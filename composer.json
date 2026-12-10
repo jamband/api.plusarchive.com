@@ -4,7 +4,7 @@
     "ext-pdo": "*",
     "guzzlehttp/guzzle": "8.6.5",
     "hashids/hashids": "5.1.0",
-    "jamband/ripple": "0.18.1",
+    "jamband/ripple": "0.20.0",
     "laravel/framework": "13.46.0"
   },
   "require-dev": {

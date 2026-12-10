@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "78bc1610932cebb3a8364af457c96310",
+    "content-hash": "af2b1368bcba78d9361811d01c234446",
     "packages": [
         {
             "name": "brick/math",
@@ -1147,25 +1147,28 @@
         },
         {
             "name": "jamband/ripple",
-            "version": "v0.18.1",
+            "version": "v0.20.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/jamband/ripple.git",
-                "reference": "287af66df3a7c7921d377e54d2f68b228749b525"
+                "reference": "523114b1393b222fa480c4b1f4c19926a1250b2f"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/jamband/ripple/zipball/287af66df3a7c7921d377e54d2f68b228749b525",
-                "reference": "287af66df3a7c7921d377e54d2f68b228749b525",
+                "url": "https://api.github.com/repos/jamband/ripple/zipball/523114b1393b222fa480c4b1f4c19926a1250b2f",
+                "reference": "523114b1393b222fa480c4b1f4c19926a1250b2f",
                 "shasum": ""
             },
             "require": {
-                "php": "^8.2"
+                "ext-curl": "*",
+                "ext-dom": "*",
+                "ext-libxml": "*",
+                "php": "^8.4"
             },
             "require-dev": {
-                "friendsofphp/php-cs-fixer": "^3.95",
-                "phpstan/phpstan": "^2.1",
-                "phpunit/phpunit": "^11.5"
+                "friendsofphp/php-cs-fixer": "3.95.33",
+                "phpstan/phpstan": "2.4.0",
+                "phpunit/phpunit": "13.5.2"
             },
             "type": "library",
             "autoload": {
@@ -1197,10 +1200,10 @@
             ],
             "support": {
                 "issues": "https://github.com/jamband/ripple/issues",
-                "source": "https://github.com/jamband/ripple/tree/v0.18.1"
+                "source": "https://github.com/jamband/ripple/tree/v0.20.0"
             },
-            "time": "2026-05-04T04:32:27+00:00",
-            "published-time": "2026-05-04T04:33:44+00:00"
+            "time": "2026-12-10T08:15:43+00:00",
+            "published-time": "2026-12-10T08:16:45+00:00"
         },
         {
             "name": "laravel/framework",
