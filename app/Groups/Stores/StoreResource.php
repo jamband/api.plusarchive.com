@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace App\Groups\Stores;
 
+use Illuminate\Http\Request;
 use Illuminate\Http\Resources\Json\JsonResource;
 
 /**
@@ -14,7 +15,7 @@ class StoreResource extends JsonResource
     /**
      * @return array<string, mixed>
      */
-    public function toArray($request): array
+    public function toArray(Request $request): array
     {
         $tags = [];
         foreach ($this->tags as $tag) {
